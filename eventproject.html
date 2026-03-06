@@ -29,6 +29,10 @@
         }
         setInterval(changebgcolcor,1000);
         // to stop the setInterval we have to use clearInterval method and for that we have
+         document.getElementById("stop").addEventListener("click",function(){
+            clearInterval(intervalid);
+           
+        });
     </script>
 </body>
 </html>
